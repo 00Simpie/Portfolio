@@ -1,0 +1,14 @@
+body {
+  background-color: #fafafa;
+}
+
+/* Hamburger menu */
+#menu-toggle:checked ~ nav {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  #menu-toggle ~ nav {
+    display: flex !important;
+  }
+}

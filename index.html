@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio van Sim Clicteur, student Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen. Bekijk mijn projecten en neem contact op.">
+  <title>Home — Sim Clicteur</title>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <!-- HEADER -->
+    <header class="py-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div class="flex items-center justify-between w-full md:w-auto">
+        <a href="index.html" class="inline-block">
+          <img src="images/logosimnobg.png" alt="Sim Clicteur" width="220" height="200" class="h-20 md:h-28 w-auto">
+        </a>
+
+        <!-- Hamburger-knop (telefoon) -->
+        <label for="menu-toggle" class="md:hidden cursor-pointer p-2 -mr-2" aria-label="Menu openen of sluiten">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </label>
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+      <nav class="hidden peer-checked:block md:block">
+        <ul class="flex flex-col md:flex-row md:items-center gap-1 md:gap-6 text-sm font-medium">
+          <li>
+            <a href="index.html" aria-current="page"
+               class="block px-3 py-2 rounded hover:bg-neutral-200 aria-[current=page]:underline aria-[current=page]:underline-offset-4">
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="portfolio.html" class="block px-3 py-2 rounded hover:bg-neutral-200">
+              Portfolio
+            </a>
+          </li>
+          <li>
+            <a href="project.html" class="block px-3 py-2 rounded hover:bg-neutral-200">
+              Project
+            </a>
+          </li>
+          <li>
+            <a href="contact.html" class="block px-3 py-2 rounded hover:bg-neutral-200">
+              Contact
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- MAIN + ASIDE -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 py-10">
+      <main class="lg:col-span-2 space-y-12">
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Home</h1>
+
+        <!-- zelfportret -->
+        <section class="relative aspect-[16/9] bg-neutral-300 overflow-hidden">
+          <img src="images/zelfportret.png" alt="Zelfportret van Sim Clicteur" width="1200" height="675" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-neutral-800/30"></div>
+          <div class="relative h-full flex items-end p-6 md:p-10">
+            <div>
+              <p class="text-white text-sm uppercase tracking-widest mb-2">Portfolio 2026–2027</p>
+              <h2 class="text-white text-2xl md:text-3xl font-semibold">Sim Clicteur</h2>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="text-2xl font-semibold mb-4">Welkom</h2>
+          <p class="text-neutral-700 leading-relaxed max-w-prose">
+           Hey, ik ben Sim. Ik ben 20 jaar en studeer Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen. Ik ben geïnteresseerd in computers en alles wat zich achter een digitaal systeem afspeelt.
+          </p>
+        </section>
+
+        <!-- projecten -->
+        <section>
+          <h2 class="text-2xl font-semibold mb-6">Uitgelicht</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <article class="group">
+              <a href="project.html" class="block">
+                <div class="aspect-[4/3] bg-neutral-200 mb-3 overflow-hidden">
+                  <!-- <img src="images/project1.jpg" alt="Project één" width="600" height="450" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"> -->
+                  <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Project 1</div>
+                </div>
+                <h3 class="font-medium group-hover:underline">Project één</h3>
+                <p class="text-sm text-neutral-600 mt-1">Korte beschrijving komt hier</p>
+              </a>
+            </article>
+
+            <article class="group">
+              <a href="project.html" class="block">
+                <div class="aspect-[4/3] bg-neutral-200 mb-3 overflow-hidden">
+                  <!-- <img src="images/project2.jpg" alt="Project twee" width="600" height="450" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"> -->
+                  <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Project 2</div>
+                </div>
+                <h3 class="font-medium group-hover:underline">Project twee</h3>
+                <p class="text-sm text-neutral-600 mt-1">Korte beschrijving komt hier</p>
+              </a>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <aside class="space-y-8">
+
+        <!-- Over mij + ronde profielfoto -->
+        <div>
+          <h2 class="text-lg font-semibold mb-4">Over mij</h2>
+          <div class="flex items-start gap-4">
+            <div class="w-20 h-20 rounded-full bg-neutral-300 shrink-0 overflow-hidden">
+            <img src="images/zelfportret.png" alt="Profielfoto van Sim Clicteur" width="80" height="80" class="w-full h-full object-cover">
+            </div>
+            <p class="text-sm text-neutral-700 leading-relaxed">
+              Mijn naam is Sim Clicteur. Ik studeer studeer Systeem- en Netwerkbeheer. Tijdens mijn opleiding werk ik onder andere met netwerken: Linux en Python. Mijn doel is om mijn technische kennis verder uit te bouwen.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-lg font-semibold mb-3">Sociale media</h2>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <a href="#" class="inline-flex items-center gap-2 hover:underline">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <!-- <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/> !-->
+                </svg>
+                Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-neutral-200 py-8 flex flex-col gap-3 md:flex-row md:justify-between md:items-center text-sm text-neutral-600">
+      <p>&copy; 2026 Sim Clicteur</p>
+      <p>
+        <a href="mailto:s168285@ap.be" class="hover:underline">s168285@ap.be</a>
+      </p>
+    </footer>
+
+  </div>
+</body>
+</html>
