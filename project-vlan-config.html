@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Segmentatie van een netwerk met VLANs en inter-VLAN routing door Sim Clicteur.">
+  <title>VLAN-configuratie — Sim Clicteur</title>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/menu.js" defer></script>
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+  <div class="max-w-6xl mx-auto px-4">
+
+    <header class="py-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div class="flex items-center justify-between w-full md:w-auto">
+        <a href="index.html" class="inline-block">
+          <img src="images/logosimnobg.png" alt="Sim Clicteur" width="220" height="200" class="h-20 md:h-28 w-auto">
+        </a>
+        <label for="menu-toggle" class="md:hidden cursor-pointer p-2 -mr-2" aria-label="Menu openen of sluiten">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </label>
+      </div>
+      <input type="checkbox" id="menu-toggle" class="hidden peer">
+      <nav class="hidden peer-checked:block md:block" aria-label="Hoofdnavigatie">
+        <ul class="flex flex-col md:flex-row md:items-center gap-1 md:gap-6 text-sm font-medium">
+          <li><a href="index.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Home</a></li>
+          <li class="relative">
+            <button type="button" data-submenu-toggle aria-expanded="false" aria-controls="submenu-portfolio"
+                    class="block px-3 py-2 rounded hover:bg-neutral-200">Portfolio</button>
+            <ul id="submenu-portfolio" hidden
+                class="md:absolute md:left-0 md:top-full md:mt-1 md:bg-white md:border md:border-neutral-200 md:shadow-sm md:min-w-[12rem] py-1">
+              <li><a href="portfolio.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Overzicht</a></li>
+              <li><a href="project-cisco-netwerk.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Cisco netwerk lab</a></li>
+              <li><a href="project-linux-server.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Linux server setup</a></li>
+              <li><a href="project-active-directory.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Active Directory</a></li>
+              <li>
+                <a href="project-vlan-config.html" aria-current="page"
+                   class="block px-3 py-2 hover:bg-neutral-100 text-sm aria-[current=page]:underline">VLAN-configuratie</a>
+              </li>
+              <li><a href="project-virtualisatie.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Virtualisatie</a></li>
+              <li><a href="project-hardware.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">PC-hardware</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 py-10">
+      <main class="lg:col-span-2 space-y-10">
+        <p class="text-sm text-neutral-500">
+          <a href="portfolio.html" class="inline-flex items-center gap-1 hover:underline">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+            </svg>
+            Terug naar portfolio
+          </a>
+        </p>
+
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight">VLAN-configuratie</h1>
+
+        <figure>
+          <div class="aspect-[16/10] bg-neutral-200 overflow-hidden">
+            <div class="w-full h-full flex items-center justify-center text-neutral-500">VLAN-schema</div>
+          </div>
+          <figcaption class="mt-3 text-sm text-neutral-500">Logische segmentatie van een netwerk met VLANs.</figcaption>
+        </figure>
+
+        <section>
+          <h2 class="text-2xl font-semibold mb-4">Over dit project</h2>
+          <p class="text-neutral-700 leading-relaxed max-w-prose">
+            Ik segmenterde een netwerk met VLANs en zorgde voor communicatie tussen de segmenten via inter-VLAN routing.
+            Dit is nuttig om verkeer te scheiden en het netwerk overzichtelijker te maken.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-2xl font-semibold mb-4">Wat ik leerde</h2>
+          <ul class="space-y-2 text-neutral-700">
+            <li class="flex items-start gap-2">
+              <svg class="w-5 h-5 mt-0.5 shrink-0 text-neutral-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+              VLAN-aanmaak en poorttoewijzing
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-5 h-5 mt-0.5 shrink-0 text-neutral-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+              Trunk links tussen switches
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-5 h-5 mt-0.5 shrink-0 text-neutral-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+              Inter-VLAN routing
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <aside class="space-y-8">
+        <div>
+          <h2 class="text-lg font-semibold mb-4">Projectinfo</h2>
+          <dl class="space-y-4 text-sm">
+            <div><dt class="text-neutral-500 font-medium">Opleiding</dt><dd>Systeem- en Netwerkbeheer</dd></div>
+            <div><dt class="text-neutral-500 font-medium">Jaar</dt><dd>2026–2027</dd></div>
+            <div><dt class="text-neutral-500 font-medium">Tools</dt><dd>Cisco Packet Tracer</dd></div>
+            <div>
+              <dt class="text-neutral-500 font-medium">Tags</dt>
+              <dd class="flex flex-wrap gap-2 mt-1">
+                <span class="px-2 py-0.5 bg-neutral-200 text-xs rounded">Netwerken</span>
+                <span class="px-2 py-0.5 bg-neutral-200 text-xs rounded">VLAN</span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <div>
+          <h2 class="text-lg font-semibold mb-3">Volgend project</h2>
+          <a href="project-virtualisatie.html" class="block group">
+            <div class="aspect-video bg-neutral-200 mb-2 overflow-hidden">
+              <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Volgend</div>
+            </div>
+            <p class="text-sm font-medium group-hover:underline">Virtualisatie →</p>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="border-t border-neutral-200 py-8 flex flex-col gap-3 md:flex-row md:justify-between md:items-center text-sm text-neutral-600">
+      <p>&copy; 2026 Sim Clicteur</p>
+      <p><a href="mailto:s168285@ap.be" class="hover:underline">s168285@ap.be</a></p>
+    </footer>
+  </div>
+</body>
+</html>

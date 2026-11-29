@@ -1,0 +1,44 @@
+[
+  {
+    "titel": "Cisco netwerk lab",
+    "samenvatting": "Opbouw van een netwerk met routers, switches en VLANs in Cisco Packet Tracer.",
+    "afbeelding": "images/project-cisco.jpg",
+    "alt": "Schema van een Cisco-netwerk in Packet Tracer",
+    "link": "project-cisco-netwerk.html"
+  },
+  {
+    "titel": "Linux server setup",
+    "samenvatting": "Installatie en configuratie van een Linux-server met gebruikers, rechten en services.",
+    "afbeelding": "images/project-linux.jpg",
+    "alt": "Terminal met Linux-commando's",
+    "link": "project-linux-server.html"
+  },
+  {
+    "titel": "Active Directory",
+    "samenvatting": "Opzetten van een domeincontroller en beheren van gebruikers en groepen.",
+    "afbeelding": "images/project-ad.jpg",
+    "alt": "Active Directory gebruikersbeheer",
+    "link": "project-active-directory.html"
+  },
+  {
+    "titel": "VLAN-configuratie",
+    "samenvatting": "Segmentatie van een netwerk met VLANs en inter-VLAN routing.",
+    "afbeelding": "images/project-vlan.jpg",
+    "alt": "VLAN-schema van een campusnetwerk",
+    "link": "project-vlan-config.html"
+  },
+  {
+    "titel": "Virtualisatie",
+    "samenvatting": "Werken met virtuele machines en netwerken in een labomgeving.",
+    "afbeelding": "images/project-vm.jpg",
+    "alt": "Overzicht van virtuele machines",
+    "link": "project-virtualisatie.html"
+  },
+  {
+    "titel": "PC-hardware",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/placeholder.png",
+    "alt": "Placeholder voor toekomstig hardwareproject",
+    "link": "project-hardware.html"
+  }
+]
