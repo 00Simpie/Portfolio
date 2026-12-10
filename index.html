@@ -7,6 +7,32 @@
   <title>Home — Sim Clicteur</title>
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="canonical" href="https://sim-clicteur.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Systeem- en netwerkbeheer — Sim Clicteur">
+  <meta property="og:description" content="Portfolio van Sim Clicteur, student Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen. Bekijk mijn projecten en neem contact op.">
+  <meta property="og:url" content="https://sim-clicteur.netlify.app/">
+  <meta property="og:image" content="https://sim-clicteur.netlify.app/images/og-image.jpg">
+  <meta property="og:locale" content="nl_BE">
+  <script src="js/darkmode.js" defer></script>
+  <script src="js/script.js" defer></script>
+  <script src="js/slideshow.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sim Clicteur",
+  "email": "s168285@ap.be",
+  "jobTitle": "Student Systeem- en Netwerkbeheer",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "AP Hogeschool Antwerpen"
+  },
+  "url": "https://sim-clicteur.netlify.app/",
+  "sameAs": []
+}
+</script>
 </head>
 <body class="bg-neutral-50 text-neutral-900">
   <div class="max-w-6xl mx-auto px-4">
@@ -36,20 +62,31 @@
               Home
             </a>
           </li>
-          <li>
-            <a href="portfolio.html" class="block px-3 py-2 rounded hover:bg-neutral-200">
-              Portfolio
-            </a>
-          </li>
-          <li>
-            <a href="project.html" class="block px-3 py-2 rounded hover:bg-neutral-200">
-              Project
-            </a>
-          </li>
+        <li class="has-submenu">
+          <button type="button" data-submenu-toggle aria-expanded="false" aria-controls="portfolio-menu" class="block px-3 py-2 rounded hover:bg-neutral-200">
+          Portfolio ▾
+          </button>
+        <ul id="portfolio-menu" class="submenu" hidden>
+          <li><a href="portfolio.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Alle projecten</a></li>
+          <li><a href="project-active-directory.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Active Directory</a></li>
+          <li><a href="project-cisco-netwerk.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Cisco Netwerk</a></li>
+          <li><a href="project-linux-server.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Linux Server</a></li>
+          <li><a href="project-virtualisatie.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Virtualisatie</a></li>
+          <li><a href="project-vlan-config.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Vlan Config</a></li>
+          <li><a href="project-hardware.html" class="block px-3 py-2 rounded hover:bg-neutral-200">PC Hardware</a></li>
+        </ul>
+        </li>
           <li>
             <a href="contact.html" class="block px-3 py-2 rounded hover:bg-neutral-200">
               Contact
             </a>
+          </li>
+          <!-- Dark mode als menu-item -->
+          <li>
+            <button type="button"id="dark-mode-toggle" aria-label="Donkere modus in- of uitschakelen" class="block px-3 py-2 rounded hover:bg-neutral-200 text-sm font-medium">
+              <span class="icon-moon" aria-hidden="true">Dark Mode</span>
+              <span class="icon-sun" aria-hidden="true">Light Mode</span>
+            </button>
           </li>
         </ul>
       </nav>
@@ -58,54 +95,70 @@
     <!-- MAIN + ASIDE -->
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 py-10">
       <main class="lg:col-span-2 space-y-12">
-        <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Home</h1>
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Systeem- en Netwerkbeheer </h1>
+        <section data-slideshow class="space-y-4">
+  <h2 class="text-2xl font-semibold">Mijn Top 3 Projecten</h2>
 
-        <!-- zelfportret -->
-        <section class="relative aspect-[16/9] bg-neutral-300 overflow-hidden">
-          <img src="images/zelfportret.png" alt="Zelfportret van Sim Clicteur" width="1200" height="675" class="absolute inset-0 w-full h-full object-cover">
-          <div class="absolute inset-0 bg-neutral-800/30"></div>
-          <div class="relative h-full flex items-end p-6 md:p-10">
-            <div>
-              <p class="text-white text-sm uppercase tracking-widest mb-2">Portfolio 2026–2027</p>
-              <h2 class="text-white text-2xl md:text-3xl font-semibold">Sim Clicteur</h2>
-            </div>
-          </div>
-        </section>
+  <div style="position:relative; min-height:280px; background:#e5e5e5; overflow:hidden; aspect-ratio:16/10;">
+
+    <!-- Slide 1 -->
+    <figure data-slide style="position:absolute; inset:0; display:flex; flex-direction:column; margin:0;">
+      <div style="flex:1; display:flex; align-items:center; justify-content:center; color:#737373; font-size:14px;">
+        Slide 1 — Cisco netwerk lab
+      </div>
+      <figcaption style="background:rgba(23,23,23,0.85); color:#fff; font-size:14px; padding:8px;">
+        Cisco netwerk lab
+      </figcaption>
+    </figure>
+
+    <!-- Slide 2 -->
+    <figure data-slide hidden style="position:absolute; inset:0; display:flex; flex-direction:column; margin:0;">
+      <div style="flex:1; display:flex; align-items:center; justify-content:center; color:#737373; font-size:14px;">
+        Slide 2 — Linux server setup
+      </div>
+      <figcaption style="background:rgba(23,23,23,0.85); color:#fff; font-size:14px; padding:8px;">
+        Linux server setup
+      </figcaption>
+    </figure>
+
+    <!-- Slide 3 -->
+    <figure data-slide hidden style="position:absolute; inset:0; display:flex; flex-direction:column; margin:0;">
+      <div style="flex:1; display:flex; align-items:center; justify-content:center; color:#737373; font-size:14px;">
+        Slide 3 — Active Directory
+      </div>
+      <figcaption style="background:rgba(23,23,23,0.85); color:#fff; font-size:14px; padding:8px;">
+        Active Directory
+      </figcaption>
+    </figure>
+
+    <!-- Bolletjes onderaan op de foto -->
+    <div data-slide-dots
+         style="position:absolute; bottom:12px; left:0; right:0; z-index:10;
+                display:flex; justify-content:center; gap:8px;">
+      <button type="button" data-slide-dot="0" aria-label="Slide 1"
+              style="width:10px; height:10px; border-radius:50%; border:none; padding:0;
+                     background:#fff; opacity:1; cursor:pointer;"></button>
+      <button type="button" data-slide-dot="1" aria-label="Slide 2"
+              style="width:10px; height:10px; border-radius:50%; border:none; padding:0;
+                     background:#fff; opacity:0.4; cursor:pointer;"></button>
+      <button type="button" data-slide-dot="2" aria-label="Slide 3"
+              style="width:10px; height:10px; border-radius:50%; border:none; padding:0;
+                     background:#fff; opacity:0.4; cursor:pointer;"></button>
+    </div>
+  </div>
+</section>
 
         <section>
-          <h2 class="text-2xl font-semibold mb-4">Welkom</h2>
-          <p class="text-neutral-700 leading-relaxed max-w-prose">
-           Hey, ik ben Sim. Ik ben 20 jaar en studeer Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen. Ik ben geïnteresseerd in computers en alles wat zich achter een digitaal systeem afspeelt.
-          </p>
-        </section>
+  <h2 class="text-2xl font-semibold mb-4">Wat houdt de opleiding Systeem- en Netwerkbeheer?</h2>
+  
+  <div class="text-neutral-700 leading-relaxed max-w-prose space-y-4">
+    <p>Systeem- en netwerkbeheer is een IT-richting waarbij je leert hoe je computers, servers en netwerken installeert, configureert en onderhoudt. Je zorgt ervoor dat computersystemen goed functioneren en dat gebruikers veilig en vlot kunnen werken.</p>
+    <p>Tijdens de opleiding leer je onder andere werken met servers, besturingssystemen zoals Windows en Linux, netwerken, cybersecurity en hardware. Je leert ook problemen opsporen en oplossen, gebruikers ondersteunen en netwerken beveiligen.</p>
+    <p>Het doel van systeem- en netwerkbeheer is ervoor zorgen dat de volledige IT-infrastructuur van een bedrijf betrouwbaar, veilig en efficiënt blijft werken.</p>
+  </div>
+</section>
 
-        <!-- projecten -->
-        <section>
-          <h2 class="text-2xl font-semibold mb-6">Uitgelicht</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <article class="group">
-              <a href="project.html" class="block">
-                <div class="aspect-[4/3] bg-neutral-200 mb-3 overflow-hidden">
-                  <!-- <img src="images/project1.jpg" alt="Project één" width="600" height="450" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"> -->
-                  <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Project 1</div>
-                </div>
-                <h3 class="font-medium group-hover:underline">Project één</h3>
-                <p class="text-sm text-neutral-600 mt-1">Korte beschrijving komt hier</p>
-              </a>
-            </article>
-
-            <article class="group">
-              <a href="project.html" class="block">
-                <div class="aspect-[4/3] bg-neutral-200 mb-3 overflow-hidden">
-                  <!-- <img src="images/project2.jpg" alt="Project twee" width="600" height="450" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"> -->
-                  <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Project 2</div>
-                </div>
-                <h3 class="font-medium group-hover:underline">Project twee</h3>
-                <p class="text-sm text-neutral-600 mt-1">Korte beschrijving komt hier</p>
-              </a>
-            </article>
-          </div>
-        </section>
+        
       </main>
 
       <aside class="space-y-8">
@@ -141,7 +194,7 @@
 
     <!-- FOOTER -->
     <footer class="border-t border-neutral-200 py-8 flex flex-col gap-3 md:flex-row md:justify-between md:items-center text-sm text-neutral-600">
-      <p>&copy; 2026 Sim Clicteur</p>
+      <p>&copy; <span id="jaar"></span> Sim Clicteur</p>
       <p>
         <a href="mailto:s168285@ap.be" class="hover:underline">s168285@ap.be</a>
       </p>

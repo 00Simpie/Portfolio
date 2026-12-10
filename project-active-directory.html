@@ -7,7 +7,30 @@
   <title>Active Directory — Sim Clicteur</title>
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="canonical" href="https://sim-clicteur.netlify.app/project-active-directory.html">
+    <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Active Directory — Sim Clicteur">
+  <meta property="og:description" content="Portfolio van Sim Clicteur, student Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen. Bekijk mijn projecten en neem contact op.">
+  <meta property="og:url" content="https://sim-clicteur.netlify.app/project-active-directory.html">
+  <meta property="og:image" content="https://sim-clicteur.netlify.app/images/og-image.jpg">
+  <meta property="og:locale" content="nl_BE">
   <script src="js/menu.js" defer></script>
+  <script src="js/darkmode.js" defer></script>
+  <script src="js/script.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Active Directory",
+  "description": "Opzetten van een domeincontroller en beheren van gebruikers en groepen in Active Directory.",
+  "author": {
+    "@type": "Person",
+    "name": "Sim Clicteur"
+  },
+  "url": "https://sim-clicteur.netlify.app/project-active-directory.html"
+}
+</script>
 </head>
 <body class="bg-neutral-50 text-neutral-900">
   <div class="max-w-6xl mx-auto px-4">
@@ -27,24 +50,29 @@
       <nav class="hidden peer-checked:block md:block" aria-label="Hoofdnavigatie">
         <ul class="flex flex-col md:flex-row md:items-center gap-1 md:gap-6 text-sm font-medium">
           <li><a href="index.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Home</a></li>
-          <li class="relative">
-            <button type="button" data-submenu-toggle aria-expanded="false" aria-controls="submenu-portfolio"
-                    class="block px-3 py-2 rounded hover:bg-neutral-200">Portfolio</button>
-            <ul id="submenu-portfolio" hidden
-                class="md:absolute md:left-0 md:top-full md:mt-1 md:bg-white md:border md:border-neutral-200 md:shadow-sm md:min-w-[12rem] py-1">
-              <li><a href="portfolio.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Overzicht</a></li>
-              <li><a href="project-cisco-netwerk.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Cisco netwerk lab</a></li>
-              <li><a href="project-linux-server.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Linux server setup</a></li>
-              <li>
-                <a href="project-active-directory.html" aria-current="page"
-                   class="block px-3 py-2 hover:bg-neutral-100 text-sm aria-[current=page]:underline">Active Directory</a>
-              </li>
-              <li><a href="project-vlan-config.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">VLAN-configuratie</a></li>
-              <li><a href="project-virtualisatie.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Virtualisatie</a></li>
-              <li><a href="project-hardware.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">PC-hardware</a></li>
-            </ul>
-          </li>
+          <li class="has-submenu">
+          <button type="button" data-submenu-toggle aria-expanded="false" aria-controls="portfolio-menu" class="block px-3 py-2 rounded hover:bg-neutral-200">
+          Portfolio ▾
+          </button>
+        <ul id="portfolio-menu" class="submenu" hidden>
+          <li><a href="portfolio.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Alle projecten</a></li>
           <li><a href="contact.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Contact</a></li>
+          <li><a href="project-active-directory.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Active Directory</a></li>
+          <li><a href="project-cisco-netwerk.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Cisco Netwerk</a></li>
+          <li><a href="project-linux-server.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Linux Server</a></li>
+          <li><a href="project-virtualisatie.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Virtualisatie</a></li>
+          <li><a href="project-vlan-config.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Vlan Config</a></li>
+          <li><a href="project-hardware.html" class="block px-3 py-2 rounded hover:bg-neutral-200">PC Hardware</a></li>
+        </ul>
+        </li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Contact</a></li>
+          <!-- Dark mode als menu-item -->
+          <li>
+            <button type="button"id="dark-mode-toggle" aria-label="Donkere modus in- of uitschakelen" class="block px-3 py-2 rounded hover:bg-neutral-200 text-sm font-medium">
+              <span class="icon-moon" aria-hidden="true">Dark Mode</span>
+              <span class="icon-sun" aria-hidden="true">Light Mode</span>
+            </button>
+          </li>
         </ul>
       </nav>
     </header>
@@ -131,7 +159,7 @@
     </div>
 
     <footer class="border-t border-neutral-200 py-8 flex flex-col gap-3 md:flex-row md:justify-between md:items-center text-sm text-neutral-600">
-      <p>&copy; 2026 Sim Clicteur</p>
+      <p>&copy; <span id="jaar"></span> Sim Clicteur</p>
       <p><a href="mailto:s168285@ap.be" class="hover:underline">s168285@ap.be</a></p>
     </footer>
   </div>

@@ -9,7 +9,9 @@ function toonTipStatus(tekst) {
     tipStatus.textContent = tekst;
     tipStatus.hidden = false;
   }
-  if (tipTekst) tipTekst.innerHTML = "";
+  if (tipTekst) {
+    tipTekst.replaceChildren();
+  }
 }
 
 async function laadTip() {
@@ -28,8 +30,9 @@ async function laadTip() {
     }
 
     tipStatus.hidden = true;
+
     const clone = tipTemplate.content.cloneNode(true);
-    clone.querySelector("p").textContent = advice;
+    clone.querySelector("p").textContent = advice; // tekst veilig zetten
     tipTekst.appendChild(clone);
   } catch (error) {
     console.error(error);

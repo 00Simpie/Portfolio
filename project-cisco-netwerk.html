@@ -7,18 +7,44 @@
   <title>Cisco netwerk lab — Sim Clicteur</title>
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="canonical" href="https://sim-clicteur.netlify.app/project-cisco-netwerk.html">
+    <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cisco Netwerk — Sim Clicteur">
+  <meta property="og:description" content="Portfolio van Sim Clicteur, student Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen. Bekijk mijn projecten en neem contact op.">
+  <meta property="og:url" content="https://sim-clicteur.netlify.app/project-cisco-netwerk.html">
+  <meta property="og:image" content="https://sim-clicteur.netlify.app/images/og-image.jpg">
+  <meta property="og:locale" content="nl_BE">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <script src="js/darkmode.js" defer></script>
+  <script src="js/script.js" defer></script>
   <script src="js/menu.js" defer></script>
+  <script src="js/slideshow.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Cisco netwerk lab",
+  "description": "Opbouw van een netwerk met routers, switches en VLANs in Cisco Packet Tracer.",
+  "author": {
+    "@type": "Person",
+    "name": "Sim Clicteur"
+  },
+  "url": "https://sim-clicteur.netlify.app/project-cisco-netwerk.html"
+}
+</script>
 </head>
 <body class="bg-neutral-50 text-neutral-900">
   <div class="max-w-6xl mx-auto px-4">
 
-    <!-- HEADER -->
+        <!-- HEADER -->
     <header class="py-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
       <div class="flex items-center justify-between w-full md:w-auto">
         <a href="index.html" class="inline-block">
           <img src="images/logosimnobg.png" alt="Sim Clicteur" width="220" height="200" class="h-20 md:h-28 w-auto">
         </a>
 
+        <!-- Alleen hamburger op telefoon -->
         <label for="menu-toggle" class="md:hidden cursor-pointer p-2 -mr-2" aria-label="Menu openen of sluiten">
           <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
@@ -33,32 +59,29 @@
           <li>
             <a href="index.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Home</a>
           </li>
-          <li class="relative">
-            <button type="button"
-                    data-submenu-toggle
-                    aria-expanded="false"
-                    aria-controls="submenu-portfolio"
-                    class="block px-3 py-2 rounded hover:bg-neutral-200">
-              Portfolio
-            </button>
-            <ul id="submenu-portfolio" hidden
-                class="md:absolute md:left-0 md:top-full md:mt-1 md:bg-white md:border md:border-neutral-200 md:shadow-sm md:min-w-[12rem] py-1">
-              <li><a href="portfolio.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Overzicht</a></li>
-              <li>
-                <a href="project-cisco-netwerk.html" aria-current="page"
-                   class="block px-3 py-2 hover:bg-neutral-100 text-sm aria-[current=page]:underline">
-                  Cisco netwerk lab
-                </a>
-              </li>
-              <li><a href="project-linux-server.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Linux server setup</a></li>
-              <li><a href="project-active-directory.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Active Directory</a></li>
-              <li><a href="project-vlan-config.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">VLAN-configuratie</a></li>
-              <li><a href="project-virtualisatie.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">Virtualisatie</a></li>
-              <li><a href="project-hardware.html" class="block px-3 py-2 hover:bg-neutral-100 text-sm">PC-hardware</a></li>
-            </ul>
-          </li>
+          <li class="has-submenu">
+          <button type="button" data-submenu-toggle aria-expanded="false" aria-controls="portfolio-menu" class="block px-3 py-2 rounded hover:bg-neutral-200">
+          Portfolio ▾
+          </button>
+        <ul id="portfolio-menu" class="submenu" hidden>
+          <li><a href="portfolio.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Alle projecten</a></li>
+          <li><a href="project-active-directory.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Active Directory</a></li>
+          <li><a href="project-cisco-netwerk.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Cisco Netwerk</a></li>
+          <li><a href="project-linux-server.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Linux Server</a></li>
+          <li><a href="project-virtualisatie.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Virtualisatie</a></li>
+          <li><a href="project-vlan-config.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Vlan Config</a></li>
+          <li><a href="project-hardware.html" class="block px-3 py-2 rounded hover:bg-neutral-200">PC Hardware</a></li>
+        </ul>
+        </li>
           <li>
             <a href="contact.html" class="block px-3 py-2 rounded hover:bg-neutral-200">Contact</a>
+          </li>
+          <!-- Dark mode als menu-item -->
+          <li>
+            <button type="button"id="dark-mode-toggle" aria-label="Donkere modus in- of uitschakelen" class="block px-3 py-2 rounded hover:bg-neutral-200 text-sm font-medium">
+              <span class="icon-moon" aria-hidden="true">Dark Mode</span>
+              <span class="icon-sun" aria-hidden="true">Light Mode</span>
+            </button>
           </li>
         </ul>
       </nav>
@@ -76,17 +99,54 @@
           </a>
         </p>
 
-        <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Cisco netwerk lab</h1>
+        <section data-slideshow class="space-y-4">
+  <h2 class="text-2xl font-semibold">Cisco Netwerk</h2>
 
-        <figure>
-          <div class="aspect-[16/10] bg-neutral-200 overflow-hidden">
-            <!-- <img src="images/project-cisco.jpg" alt="Schema van een Cisco-netwerk in Packet Tracer" width="1200" height="750" class="w-full h-full object-cover"> -->
-            <div class="w-full h-full flex items-center justify-center text-neutral-500">Netwerkschema</div>
-          </div>
-          <figcaption class="mt-3 text-sm text-neutral-500">
-            Voorbeeld van een netwerktopologie in Cisco Packet Tracer.
-          </figcaption>
-        </figure>
+  <div style="position:relative; min-height:280px; background:#e5e5e5; overflow:hidden; aspect-ratio:16/10;">
+
+    <figure data-slide style="position:absolute; inset:0; display:flex; flex-direction:column; margin:0;">
+      <div style="flex:1; display:flex; align-items:center; justify-content:center; color:#737373; font-size:14px;">
+        Slide 1 — netwerktopologie
+      </div>
+      <figcaption style="background:rgba(23,23,23,0.85); color:#fff; font-size:14px; padding:8px;">
+        Overzicht van de netwerktopologie
+      </figcaption>
+    </figure>
+
+    <figure data-slide hidden style="position:absolute; inset:0; display:flex; flex-direction:column; margin:0;">
+      <div style="flex:1; display:flex; align-items:center; justify-content:center; color:#737373; font-size:14px;">
+        Slide 2 — routerconfiguratie
+      </div>
+      <figcaption style="background:rgba(23,23,23,0.85); color:#fff; font-size:14px; padding:8px;">
+        Basisconfiguratie van de router
+      </figcaption>
+    </figure>
+
+    <figure data-slide hidden style="position:absolute; inset:0; display:flex; flex-direction:column; margin:0;">
+      <div style="flex:1; display:flex; align-items:center; justify-content:center; color:#737373; font-size:14px;">
+        Slide 3 — connectiviteitstest
+      </div>
+      <figcaption style="background:rgba(23,23,23,0.85); color:#fff; font-size:14px; padding:8px;">
+        Ping-test tussen hosts
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- Slider-balk onder de foto -->
+  <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+    <button type="button"
+            data-slide-prev
+            style="padding:8px 16px; border:1px solid #d4d4d4; background:#fff; cursor:pointer; font-size:14px;">
+      ← Vorige
+    </button>
+    <span data-slide-indicator style="font-size:14px; color:#737373;">1 / 3</span>
+    <button type="button"
+            data-slide-next
+            style="padding:8px 16px; border:1px solid #d4d4d4; background:#fff; cursor:pointer; font-size:14px;">
+      Volgende →
+    </button>
+  </div>
+</section>
 
         <section>
           <h2 class="text-2xl font-semibold mb-4">Over dit project</h2>
@@ -118,36 +178,6 @@
               Connectiviteit testen met ping en traceroute
             </li>
           </ul>
-        </section>
-
-        <section>
-          <h2 class="text-2xl font-semibold mb-6">Galerij</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <figure>
-              <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
-                <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Foto 1</div>
-              </div>
-              <figcaption class="mt-2 text-xs text-neutral-500">Detail 1</figcaption>
-            </figure>
-            <figure>
-              <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
-                <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Foto 2</div>
-              </div>
-              <figcaption class="mt-2 text-xs text-neutral-500">Detail 2</figcaption>
-            </figure>
-            <figure>
-              <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
-                <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Foto 3</div>
-              </div>
-              <figcaption class="mt-2 text-xs text-neutral-500">Detail 3</figcaption>
-            </figure>
-            <figure>
-              <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
-                <div class="w-full h-full flex items-center justify-center text-neutral-500 text-sm">Foto 4</div>
-              </div>
-              <figcaption class="mt-2 text-xs text-neutral-500">Detail 4</figcaption>
-            </figure>
-          </div>
         </section>
       </main>
 
@@ -189,9 +219,9 @@
       </aside>
     </div>
 
-    <!-- FOOTER -->
+    <!-- FOOTER: #jaar is verplicht voor script.js -->
     <footer class="border-t border-neutral-200 py-8 flex flex-col gap-3 md:flex-row md:justify-between md:items-center text-sm text-neutral-600">
-      <p>&copy; 2026 Sim Clicteur</p>
+      <p>&copy; <span id="jaar"></span> Sim Clicteur</p>
       <p>
         <a href="mailto:s168285@ap.be" class="hover:underline">s168285@ap.be</a>
       </p>
